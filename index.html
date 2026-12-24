@@ -31,6 +31,10 @@ a{color:inherit}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-family:var(--display);font-weight:800;font-size:1.15rem;text-decoration:none;letter-spacing:.01em}
 .logo b{color:var(--sun)}
+.home{font-size:.9rem;font-weight:700;text-decoration:none;white-space:nowrap;padding:8px 12px;margin-right:12px;border-radius:999px;background:rgba(255,255,255,.12)}
+.home:hover{background:rgba(255,255,255,.22)}
+.bar .home+.logo{margin-right:auto}
+@media(max-width:600px){.home{padding:8px 10px;margin-right:8px}.bar .home+.logo{display:none}}
 .bar nav{display:flex;gap:6px;align-items:center}
 .bar nav a{font-size:.9rem;text-decoration:none;padding:8px 12px;border-radius:999px;color:#dfe7f3}
 .bar nav a:hover{background:rgba(255,255,255,.1);color:#fff}
@@ -165,6 +169,7 @@ footer b{color:#fff;font-family:var(--display);font-size:1.1rem}
 
 <div class="bar">
   <div class="wrap">
+    <a class="home" href="/">&larr; mcbiom</a>
     <a class="logo" href="#top">Isle of Man <b>Colouring</b> Books</a>
     <nav>
       <a href="#cosy">Cosy</a>
@@ -299,6 +304,7 @@ footer b{color:#fff;font-family:var(--display);font-size:1.1rem}
 <footer>
   <div class="wrap">
     <p><b>Isle of Man Colouring Books</b></p>
+    <p><a href="/">More from mcbiom: jigsaws, planners and more</a></p>
     <p>Checkout and delivery are handled by Amazon. The buttons open each book's page on Amazon UK.</p>
     <p>&copy; <span id="y">2026</span></p>
   </div>
